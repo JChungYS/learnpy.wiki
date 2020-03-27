@@ -11,9 +11,11 @@ Struggle with FastAI:
 1. GPU or not GPU, that is the problem and I'm in the cloud.
 There are so many choices of Jupiter notebook, Ipython, Collab, Gradient, Linux or not Linux. I got stuck most of the time.
 2. I tried running lesson three the 'planet' notebook, it took 50 minutes to run a cycle. Thus, run that notebook need 10 hours. I am using a virtual machine with ubuntu 19.
-3. It's good to learn more about pytorch and Tensor flow.
+3. It's good to learn more about PyTorch and Tensor flow.
 4. It's very helpful for FastAI's top-down approach, do the job and then try to figure out how to get the job done, learned by doing. I found that is very helpful or at least fit for me.
-5. I found model thinker the book and the revision of my mathematics help me a lot, and shift my mindset from a not-too math people to data scientist mindset.
+5. I found Scott Page's book "Model Thinker" and the revision of my mathematics from Goodfellow's deep learning book
+help me a lot, and shift my mindset from a not-too math people to a data scientist mindset.
+6. Try to save the data in different cloud platform and figure out which direction is which can be rather painful -- I tried Win 10, then I tried VM Virtualbox(ubuntu 19).
 
 
 
