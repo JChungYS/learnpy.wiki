@@ -54,7 +54,27 @@ I also got a problem running the course 3 notebook of IMDB, it took me too long.
 What I am planning to do, is try to run locally and set my computer power mode of keep running. I tried to keep learning more about theory in lesson 5. 
 
 ##April 3rd, 2020
+
 I found course version-4, tried working on it. Then I found it need fastai2. Then I went back to course version 3. I started playing with the code. Setup colab is essential -- mount google drive, save a copy, run the !curl command, set run in GPU. Click-ctrl the definition seems not working in colab. The shortcut keys in Jupyter notebook are different from colab. You don't need to install the package in colab, you may need to work more on jb. OK. I will try to learn more about  dogs and cats. I think Jeremy is right, be familiar with the first three lesson can be very crucial to move forward.
 
+Resnet34: loss_rate a bit less than - 0.07
+Resnet50: 
 
+epoch	train_loss	valid_loss	error_rate	time
+
+0	0.726337	0.338117	0.108254	02:10
+
+1	0.498523	0.260563	0.077808	02:09
+
+2	0.410364	0.227800	0.072395	02:13
+
+3	0.327849	0.201676	0.066982	02:12
+
+4	0.264710	0.191310	0.058863	02:12
+
+5	0.174412	0.157163	0.045332	02:13
+
+6	0.125871	0.135939	0.043302	02:10
+
+7	0.132727	0.129847	0.040595	02:10
 
