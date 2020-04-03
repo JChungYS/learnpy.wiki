@@ -29,7 +29,7 @@ help me a lot, and shift my mindset from a not-too math people to a data scienti
 a. git, b. jupyter notebook/Ipython, c.cloud computing/Collab, d.conda, e. and a number of ways of doing things and different resources 
 
 
-## March 30
+# March 30
 
 Just browsing through fast.ai lesson 4 video.
 
@@ -47,7 +47,7 @@ noon time now.
 
 Found a good article about FASTAI(Feb 2020): https://www.mdpi.com/2078-2489/11/2/108/htm
 
-##Mar 31, 2020
+# Mar 31, 2020
 
 Yesterday, run the IMDB notebook, halfway. Watch the video of fast.ai lesson 4, more theory. Fastai2 is for people would like to contribute. I would like to contribute, but I got stuck there, sth like g...viz not installed. Not try to start from the first one, but go ahead and start to somewhere else. 
 I also got a problem running the course 3 notebook of IMDB, it took me too long. The computer went to sleep mode when I went to do something else. The accuracy jump to something 0.29. Then, I run another 10 cycles, it disconnected after 2nd cycles, every cycle it takes about 50+ minutes. Sometimes I confused the figure about with or without GPU. Yes, that can be rather frustrating.
