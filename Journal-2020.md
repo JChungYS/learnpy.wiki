@@ -79,3 +79,9 @@ epoch	train_loss	valid_loss	error_rate	time
 7	0.132727	0.129847	0.040595	02:10
 
 Even better, after unfreeze, loss-rate: 0.0365
+---
+Try running MNIST fashion code from TF tutorial to Fastai NB. The input and output of the model are different. Then, I tried MNIST fashion code from MLMastery, end up 3 dim out, but they require 4 dim. I just found one block is missing. It's is very difficult to keep track of which notebook is which since I have been trying different things around.
+The coding practice is not successful, but still a very good learning process.
+PM
+Try using the code from MachineLearnMastery.com and try to run in Jupiter notebook in my local machine or colab. Both are not successful. Thus, running copied codes from one source to a different platform and environment can be challenging.
+https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-fashion-mnist-clothing-classification/
