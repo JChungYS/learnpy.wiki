@@ -78,3 +78,4 @@ epoch	train_loss	valid_loss	error_rate	time
 
 7	0.132727	0.129847	0.040595	02:10
 
+Even better, after unfree: 0.0365
