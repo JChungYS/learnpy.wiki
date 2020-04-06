@@ -55,6 +55,7 @@ What I am planning to do, is try to run locally and set my computer power mode o
 
 # April 3rd, 2020
 
+
 I found course version-4, tried working on it. Then I found it need fastai2. Then I went back to course version 3. I started playing with the code. Setup colab is essential -- mount google drive, save a copy, run the !curl command, set run in GPU. Click-ctrl the definition seems not working in colab. The shortcut keys in Jupyter notebook are different from colab. You don't need to install the package in colab, you may need to work more on jb. OK. I will try to learn more about  dogs and cats. I think Jeremy is right, be familiar with the first three lesson can be very crucial to move forward.
 
 Resnet34: loss_rate a bit less than - 0.07
@@ -89,6 +90,8 @@ https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-fashion
 --
 # April 6, 2020 Got Stuck, going for GCP
 
+I got stuck a few days ago, as I found out collab is not working with widget.
+
 I have been trying different machines and platforms, fastai, fastai2, in colab, ubuntu in virutal box in win10 and also Conda in Win10 of my notebook with 1050Ti . I also tried gradient.
  
 The following are the lessons that I learned are going along with the mainstream, especially for a beginner, like me. 
@@ -97,3 +100,5 @@ The following are the lessons that I learned are going along with the mainstream
 3. Use Google Cloud, most people using it and quite likely have longer support, got $300 quota-free. 
 4. Following what the developer is using can be a safe path, but that is against the keep trying and innovative principles. Try to figure out your mind, which way you want to go, swaying back and forth get you to nowhere.
 5. I am setting up my GCP and hoping and waiting for the approval of my instance, it will work fine.
+6. For browsing through the notebook occasionally, I think colab can still be good free resources.
+
