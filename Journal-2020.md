@@ -85,3 +85,15 @@ The coding practice is not successful, but still a very good learning process.
 PM
 Try using the code from MachineLearnMastery.com and try to run in Jupiter notebook in my local machine or colab. Both are not successful. Thus, running copied codes from one source to a different platform and environment can be challenging.
 https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-fashion-mnist-clothing-classification/
+
+--
+# April 6, 2020 Got Stuck, going for GCP
+
+I have been trying different machines and platforms, fastai, fastai2, in colab, ubuntu in virutal box in win10 and also Conda in Win10 of my notebook with 1050Ti . I also tried gradient.
+ 
+The following are the lessons that I learned are going along with the mainstream, especially for a beginner, like me. 
+1. Looking for a different platform, comparing the pricing of different usage, different degrees of setting it up, etc .... can take you a lot of time.  
+2. Use ubuntu in Vbox seems to be a good option for me. Window is useful with excel in the later lessons.
+3. Use Google Cloud, most people using it and quite likely have longer support, got $300 quota-free. 
+4. Following what the developer is using can be a safe path, but that is against the keep trying and innovative principles. Try to figure out your mind, which way you want to go, swaying back and forth get you to nowhere.
+5. I am setting up my GCP and hoping and waiting for the approval of my instance, it will work fine.
