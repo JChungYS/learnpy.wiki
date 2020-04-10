@@ -1,6 +1,4 @@
-# Journal 
-
-March 27, 2020
+# March 27, 2020
 
 I tried the Standford Course of NLP, years ago, got started with RE -- regular expression and got the couple lesson done. Then, the rest is too difficult the learning curve is very deep.
 Then I tried Andrew Ng's deep learning with Standford, which is still quite difficult.
