@@ -101,7 +101,7 @@ can take you a lot of time.
 5. I am setting up my GCP and hoping and waiting for the approval of my instance, it will work fine.
 6. For browsing through the notebook occasionally, I think colab can still be good free resources.
 
-# April 10
+# April 10 FastAI2 is working!
 
 Last couple days set up GCP, and not able to find the resource n2d-highmem-8 machine with Tesla P100 Accelerator as fastai forum suggested. I learned more thing about: gcloud compute list machine-types(accelerator-types) . I also started learning from the mini-course in Kaggle, etc ... 
 Found in forum that people can work on Fastai 2 with Kaggle and Collab.
@@ -110,7 +110,7 @@ Anyay I will try working on fastai2. Got some problem with the test of nb_dev_te
 
 RuntimeError: cuda runtime error (801) : operation not supported at C:\w\1\s\tmp_conda_3.7_100118\conda\conda-bld\pytorch_1579082551706\work\torch/csrc/generic/StorageSharing.cpp:245
 
-Just figured out pytorch 1.4.0 and pyvision 0.5.0 is not working with Window, installed again and it take some time.
+Just figured out pytorch 1.4.0 and pyvision 0.5.0 is not working with Window, installed again and it takes some time.
 
 
 
