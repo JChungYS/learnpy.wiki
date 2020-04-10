@@ -95,10 +95,23 @@ I got stuck a few days ago, as I found out collab is not working with widget.
 I have been trying different machines and platforms, fastai, fastai2, in colab, ubuntu in virutal box in win10 and also Conda in Win10 of my notebook with 1050Ti . I also tried gradient.
  
 The following are the lessons that I learned are going along with the mainstream, especially for a beginner, like me. 
-1. Looking for a different platform, comparing the pricing of different usage, different degrees of setting it up, etc .... can take you a lot of time.  
+1. Looking for a different platform, comparing the pricing of different usage, different degrees of setting it up, etc .... 
+can take you a lot of time.  
 2. Use ubuntu in Vbox seems to be a good option for me. Window is useful with excel in the later lessons.
 3. Use Google Cloud, most people using it and quite likely have longer support, got $300 quota-free. 
 4. Following what the developer is using can be a safe path, but that is against the keep trying and innovative principles. Try to figure out your mind, which way you want to go, swaying back and forth get you to nowhere.
 5. I am setting up my GCP and hoping and waiting for the approval of my instance, it will work fine.
 6. For browsing through the notebook occasionally, I think colab can still be good free resources.
+
+# April 10
+
+Last couple days set up GCP, and not able to find the resource n2d-highmem-8 machine with Tesla P100 Accelerator as fastai forum suggested. I learned more thing about: gcloud compute list machine-types(accelerator-types) . I also started learning from the mini-course in Kaggle, etc ... 
+Found in forum that people can work on Fastai 2 with Kaggle and Collab.
+I tried my ubuntu vbox in Win10. The screens became smaller after I change memory of some other setting in the vbox setting. 
+Anyay I will try working on fastai2. Got some problem with the test of nb_dev_test, or something like that. It was fixed after reply of a good guy from FastAi. Some error after the test, but it is ok to run the nb in fastai2 with the fastai2 environment in Win10, according to the setup instruction. Come across something gvizgraph and azure,  !pip install fixed the first one, but second one, cannot install the whole azure, and I don't need to just install the specific one as the error message shown. It went well until the cell of first training, with the following error:
+
+RuntimeError: cuda runtime error (801) : operation not supported at C:\w\1\s\tmp_conda_3.7_100118\conda\conda-bld\pytorch_1579082551706\work\torch/csrc/generic/StorageSharing.cpp:245
+
+
+
 
