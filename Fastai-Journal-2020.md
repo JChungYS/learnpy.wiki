@@ -110,6 +110,8 @@ Anyay I will try working on fastai2. Got some problem with the test of nb_dev_te
 
 RuntimeError: cuda runtime error (801) : operation not supported at C:\w\1\s\tmp_conda_3.7_100118\conda\conda-bld\pytorch_1579082551706\work\torch/csrc/generic/StorageSharing.cpp:245
 
+Just figured out pytorch 1.4.0 and pyvision 0.5.0 is not working with Window, installed again and it take some time.
+
 
 
 
