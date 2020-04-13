@@ -65,7 +65,7 @@ As a newbie learning in the transition between FASTAI and FASTAI2 along with COV
 https://forums.fast.ai/t/a-walk-with-fastai2-vision-study-group-and-online-lectures-megathread/59929
 
 I just started and would like to see how far I can go. Thanks. Zachary.
---
-Yes improved loss rate with Resnet50 model, from 0.07 to 0.03. The training time is less than 2 minute per cycle. I ran first time 4 cycles with the above result. Surprising running another 6 cycles, with very high loss rates from 0.79 to 0.9. Hmm, need to try more.(10:59 a.m. HK time)
+Yes improved loss rate with Resnet50 model, from 0.07 to 0.03. The training time is less than 2 minutes per cycle. I ran first time 4 cycles with the above result. Surprising running another 6 cycles, with very high loss rates from 0.79 to 0.9. Hmm, need to try more.(10:59 a.m. HK time) How does the code: the learn.load('stage-1') matter?
+
 
 
