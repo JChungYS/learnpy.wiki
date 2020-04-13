@@ -113,5 +113,10 @@ RuntimeError: cuda runtime error (801) : operation not supported at C:\w\1\s\tmp
 Just figured out pytorch 1.4.0 and pyvision 0.5.0 is not working with Window, installed again and it takes some time.
 
 
+# April 13
+As a newbie learning in the transition between FASTAI and FASTAI2 along with COVID19 issues is not that easy. Setting up the environment can be a very frustrating experience. BTW, I don't have one year python coding experience, but fastai point me to different directions to learn a lot of new things like kaggle, spacy and some very practical issues and etiquette being involved in a community. I am still learning. I think the FASTAI community is very forgiving. I am very gracious to find out the course using Collab: a walkthrough by Zachary Mueller.
+https://forums.fast.ai/t/a-walk-with-fastai2-vision-study-group-and-online-lectures-megathread/59929
+
+I just started and would like to see how far I can go. Thanks. Zachary.
 
 
