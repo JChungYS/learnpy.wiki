@@ -69,5 +69,52 @@ Yes improved loss rate with Resnet50 model, from 0.07 to 0.03. The training time
 
 I shared in the fastai forum in replying/discussing, what should we do while we are waiting for the training result. I think browsing forums and helping with the ai community can be one, looking up some terminology and code can be another. I suggested using a tomato timer or Pomodoro timer. 
 
+# April 14, 2020
+So far for fastai2, Mueller's Colab resolution is working well for me.
+With the following Error message, while !pip install:
+```
+ERROR: torchvision 0.5.0 has requirement torch==1.4.0, but you'll have torch 1.3.1 which is incompatible.
+Installing collected packages: torch
+  Found existing installation: torch 1.4.0
+    Uninstalling torch-1.4.0:
+      Successfully uninstalled torch-1.4.0
+Successfully installed torch-1.3.1
+Collecting torchvision==0.4.2
+  Downloading https://files.pythonhosted.org/packages/9b/e2/2b1f88a363ae37b2ba52cfb785ddfb3dd5f7e7ec9459e96fd8299b84ae39/torchvision-0.4.2-cp36-cp36m-manylinux1_x86_64.whl (10.2MB)
+     |████████████████████████████████| 10.2MB 17.3MB/s 
+Requirement already satisfied: numpy in /usr/local/lib/python3.6/dist-packages (from torchvision==0.4.2) (1.18.2)
+Requirement already satisfied: torch==1.3.1 in /usr/local/lib/python3.6/dist-packages (from torchvision==0.4.2) (1.3.1)
+Requirement already satisfied: pillow>=4.1.1 in /usr/local/lib/python3.6/dist-packages (from torchvision==0.4.2) (7.0.0)
+Requirement already satisfied: six in /usr/local/lib/python3.6/dist-packages (from torchvision==0.4.2) (1.12.0)
+ERROR: fastai2 0.0.16 has requirement torchvision>=0.5, but you'll have torchvision 0.4.2 which is incompatible.
+Installing collected packages: torchvision
+  Found existing installation: torchvision 0.5.0
+    Uninstalling torchvision-0.5.0:
+      Successfully uninstalled torchvision-0.5.0
+Successfully installed torchvision-0.4.2
+Collecting Pillow==6.2.1
+  Downloading https://files.pythonhosted.org/packages/10/5c/0e94e689de2476c4c5e644a3bd223a1c1b9e2bdb7c510191750be74fa786/Pillow-6.2.1-cp36-cp36m-manylinux1_x86_64.whl (2.1MB)
+     |████████████████████████████████| 2.1MB 31.9MB/s 
+ERROR: fastai2 0.0.16 has requirement torchvision>=0.5, but you'll have torchvision 0.4.2 which is incompatible.
+ERROR: albumentations 0.1.12 has requirement imgaug<0.2.7,>=0.2.5, but you'll have imgaug 0.2.9 which is incompatible.
+```
+Got a notice: "Session crashed with unknown reason", but it is still working with good speed running test, each cycle less than 2 minutes for the pet notebook.
+Observation:
+fit_one_cycle(4) -- error rate as good as 0.075, after unfreeze error rate 1.3.
+train loss 0.02 higher than valid loss.
+3	0.273612	0.256866	0.075778	01:08
+After unfreeze:
+3	0.308345	0.407288	0.130582	01:12
+with LR - (1e -6, 1e -4)
+0.177053	0.242295	0.071042	01:14
+
+
+learn.load('resnet50')
+learn.unfreeze()
+learn.fit_one_cycle(2, lr_max=slice(1e-5,4e-4))
+
+With ResNet50
+0.110266	0.216210	0.064276	01:34
+
 
 
