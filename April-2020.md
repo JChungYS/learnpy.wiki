@@ -117,4 +117,12 @@ With ResNet50
 0.110266	0.216210	0.064276	01:34
 
 
+Running well with 04_multi_label.pynb with GPU:
+epoch	train_loss	valid_loss	accuracy_multi	time
+0	0.943884	0.754793	0.637353	00:04
+1	0.727121	0.269206	0.917353	00:04
+2	0.514347	0.153083	0.946176	00:04
+3	0.392439	0.144709	0.947059	00:04
+4	0.318968	0.140796	0.948529	00:04
+Tried ran without GPU -- which is 30 minutes + for cycle.
 
