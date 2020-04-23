@@ -138,3 +138,28 @@ Running Tesla T4, rather than P100
 ---
 The resource of P100 is not always available in Colab, Colab-Pro 9.9US/month available in the U.S. Thus, I may need to go back to GCP for a P100 as my next step.
 
+
+#April 23, 2020 Fastai2 Docementation
+
+Recently I have an overview of Fastai, which includes some like components.
+
+![](E:\Desktop\fastAINutshell.,png)
+
+It's good to have a snapshot of the structure. I also posted something that I learned in Fastai Forum, Best Practice Wiki.
+Ask questions:
+Probably, you can google or some good practice in StackOverflow or somewhere else for general ai practice, programming, etc. If you can think about something very specific for Fastai. Please add more here.
+
+Figure out what is the uniqueness of Fastai and yourself. Good practice by asking questions:
+
+a. How fastai is a good match for you?
+b. What is your purpose of learning FastAI?
+c. What is your learning rate -Lr?
+d. What is your model, cf. ResNet?
+e. What is your pattern and rhyme of your learning style?
+f. What can be the loss rate of your learning?
+g. How do you evaluate the accuracy and ways of validating what you learned?
+h. How would you apply a universal approximation theorem in your learning journey?
+i. How would you deal with the data and info you get from Fastai?
+j. What more questions can be helpful for you and others?
+
+Be inspired by FastAi that we can learn from about learning models and the process of developing AI fast or slow as our own learning journey, which can be extended much further beyond fastai. Thus, Thank you FastAI and the community.
