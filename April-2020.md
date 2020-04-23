@@ -127,24 +127,26 @@ epoch	train_loss	valid_loss	accuracy_multi	time
 Tried ran without GPU -- which is 30 minutes + for cycle.
 
 #April 16
+
 Running the nb of Mueller's course until:
 05_Style_Transfer-checkpoint.ipynb, 
 in homework/
-
+```
 learn = Learner(dls, net, loss_func=loss_func).load('224')
 out of memory.
 Even after I changed my BS =2.
 Running Tesla T4, rather than P100
----
+```
+
 The resource of P100 is not always available in Colab, Colab-Pro 9.9US/month available in the U.S. Thus, I may need to go back to GCP for a P100 as my next step.
 
 
-#April 23, 2020 Fastai2 Docementation
+# April 23, 2020 Fastai2 Docementation
 
 Recently I have an overview of Fastai, which includes some like components.
 
-![](E:\Desktop\fastAINutshell.
-png)
+![FastAI2Snapshot](https://forums.fast.ai/uploads/default/original/3X/a/d/ade022149604ac38ecddbe0cb1d85323343997e4.png)
+
 
 It's good to have a snapshot of the structure. I also posted something that I learned in Fastai Forum, Best Practice Wiki.
 Ask questions:
