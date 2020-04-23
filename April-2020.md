@@ -126,7 +126,7 @@ epoch	train_loss	valid_loss	accuracy_multi	time
 4	0.318968	0.140796	0.948529	00:04
 Tried ran without GPU -- which is 30 minutes + for cycle.
 
-#April 16
+# April 16
 
 Running the nb of Mueller's course until:
 05_Style_Transfer-checkpoint.ipynb, 
@@ -141,7 +141,7 @@ Running Tesla T4, rather than P100
 The resource of P100 is not always available in Colab, Colab-Pro 9.9US/month available in the U.S. Thus, I may need to go back to GCP for a P100 as my next step.
 
 
-# April 23, 2020 Fastai2 Docementation
+# April 23, 2020 Fastai2 Documentation
 
 Recently I have an overview of Fastai, which includes some like components.
 
